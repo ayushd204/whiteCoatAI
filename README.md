@@ -102,9 +102,7 @@ Chat endpoint for sending messages to the chatbot
 
 ## Demonstration
 
-<video controls width="600">
-    <source src="static/Demo.mov" type="video/mp4">
-</video>
+The video is not embedded here due to file size issue from github and so is inside of the static directory for raw download.
 
 <img src="static/Mail1.png" alt="Mail demo" width="500" height="300">
 <img src="static/Mail2.png" alt="Mail demo" width="500" height="300">
