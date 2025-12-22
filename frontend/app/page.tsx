@@ -73,7 +73,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950 text-slate-50">
-      {/* Header */}
+      //header
       <header className="bg-slate-950/80 backdrop-blur-sm border-b border-emerald-900/40 shadow-sm">
         <div className="max-w-6xl mx-auto px-4 py-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3">
@@ -93,8 +93,7 @@ export default function Home() {
           </div>
         </div>
       </header>
-
-      {/* Messages Area */}
+      //message area
       <ScrollArea className="flex-1 px-4 py-6">
         <div className="max-w-4xl mx-auto space-y-6">
           {messages.length === 0 && (
@@ -218,10 +217,8 @@ export default function Home() {
           <div ref={messagesEndRef} />
         </div>
       </ScrollArea>
-
       <Separator className="bg-slate-800" />
-
-      {/* Input Area */}
+      //input area
       <div className="bg-slate-950/90 backdrop-blur-sm border-t border-slate-800 px-4 py-4">
         <form onSubmit={sendMessage} className="max-w-4xl mx-auto">
           <div className="flex gap-2">
