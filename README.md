@@ -102,7 +102,7 @@ Chat endpoint for sending messages to the chatbot
 
 ## Demonstration
 
-The video is not embedded here due to file size issue from github and so is inside of the static directory for raw download.
+### NOTE: The app demo video is not embedded here due to file size issue from github and so is inside of the static directory for raw download. However, the mail confirmations from the video demo are shown below.
 
 <img src="static/Mail1.png" alt="Mail demo" width="500" height="300">
 <img src="static/Mail2.png" alt="Mail demo" width="500" height="300">
